@@ -273,6 +273,7 @@ El reporte incluye:
 
 **Tomás Campoy Rojo**
 - GitHub: [@tomcrojo](https://github.com/tomcrojo)
+- Web: [tomcrojo.com](https://tomcrojo.com)
 
 ---
 
